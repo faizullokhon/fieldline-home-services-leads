@@ -22,9 +22,10 @@ python3 -m http.server 4173
 
 Then visit `http://localhost:4173`.
 
-## Live private site
+## Live sites
 
-https://fieldline-home-services-leads.saidovismoil2233.chatgpt.site
+- Public Vercel deployment: https://fieldline-home-services-leads.vercel.app
+- Alternate access-controlled deployment: https://fieldline-home-services-leads.saidovismoil2233.chatgpt.site
 
 ## Research note
 
